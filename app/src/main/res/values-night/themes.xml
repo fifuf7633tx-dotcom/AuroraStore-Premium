@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ SPDX-FileCopyrightText: 2026 Aurora OSS
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+<resources>
+
+    <style name="AppTheme" parent="Theme.Material3.DynamicColors.Dark.NoActionBar">
+        <item name="chipStyle">@style/Chip.Filter</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <!-- Brand accent for devices without dynamic color (Android 11 and below) -->
+        <item name="colorPrimary">@color/colorAccentLight</item>
+        <item name="android:colorBackground">@color/surfaceDark</item>
+        <item name="colorSurface">@color/surfaceDark</item>
+        <item name="colorTertiary">@color/colorGold</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Premium.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Premium.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Premium.Large</item>
+    </style>
+</resources>

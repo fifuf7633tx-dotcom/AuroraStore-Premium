@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ SPDX-FileCopyrightText: 2021 Aurora OSS
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+<resources>
+    <!--Premium brand colors-->
+    <color name="colorAccent">#5B3FE0</color>
+    <color name="colorAccentLight">#C9BEFF</color>
+    <color name="colorGold">#E9C26B</color>
+    <color name="surfaceLight">#FBF9FF</color>
+    <color name="surfaceDark">#0D0C13</color>
+    <color name="ic_launcher_background">#5B3FE0</color>
+</resources>
